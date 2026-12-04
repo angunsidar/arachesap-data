@@ -1,10 +1,10 @@
 {
-  "benzin": 70.3,
-  "dizel": 86.6,
-  "lpg": 31.28,
+  "benzin": 74.5,
+  "dizel": 93.4,
+  "lpg": 33.15,
   "elektrik_ev": 3.92,
   "elektrik_ac": 9.9,
   "elektrik_dc": 13.5,
-  "guncelleme": "2026-11-26",
+  "guncelleme": "2026-12-04",
   "kaynak": "petrolofisi.com.tr (ulusal medyan)"
 }
